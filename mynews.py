@@ -2,9 +2,7 @@ from flask import Flask
 
 app = Flask(__name__)
 
-fake_news_db = [
-    f"Title : fake news {i}" for i in range(10)
-]
+fake_news_db = [{"title": f"fake news {i}"} for i in range(10)]
 
 @app.get("/")
 def index():
